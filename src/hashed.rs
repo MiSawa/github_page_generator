@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-use anyhow::{Result, anyhow, ensure};
+use anyhow::{anyhow, ensure, Result};
 use camino::{Utf8Path as Path, Utf8PathBuf as PathBuf};
 
 use crate::resources::RawAsset;

@@ -1,7 +1,7 @@
 use std::sync::{Arc, Mutex};
 
 use handlebars::{
-    Context, Handlebars, Helper, HelperResult, Output, RenderContext, RenderErrorReason, to_json,
+    to_json, Context, Handlebars, Helper, HelperResult, Output, RenderContext, RenderErrorReason,
 };
 use itertools::Itertools as _;
 

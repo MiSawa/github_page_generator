@@ -1,7 +1,7 @@
 use anyhow::Result;
 use camino::{Utf8Path as Path, Utf8PathBuf as PathBuf};
 
-use crate::{Context, Value, resources::Page, value};
+use crate::{resources::Page, value, Context, Value};
 
 pub struct TemplatedPage {
     url: PathBuf,

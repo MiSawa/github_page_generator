@@ -5,12 +5,12 @@ use camino::{Utf8Path as Path, Utf8PathBuf as PathBuf};
 use clap::Parser;
 use handlebars::Handlebars;
 use mssg::{
-    SSBuilder, SourceTree, css, frontmatter,
+    css, frontmatter,
     markdown::MarkdownDocument,
     resources::{RawAsset, Resource},
     templates,
     utils::hexsum,
-    value,
+    value, SSBuilder, SourceTree,
 };
 
 fn configure_handlebars(handlebars: &mut Handlebars) -> Result<()> {

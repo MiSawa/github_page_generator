@@ -1,10 +1,10 @@
 use std::{collections::HashMap, ops::Range};
 
-use anyhow::{Result, anyhow, ensure};
+use anyhow::{anyhow, ensure, Result};
 use camino::Utf8Path as Path;
 use either::Either;
 use itertools::Itertools as _;
-use pulldown_cmark::{CodeBlockKind, CowStr, Event, InlineStr, Options, Parser, Tag, TagEnd, html};
+use pulldown_cmark::{html, CodeBlockKind, CowStr, Event, InlineStr, Options, Parser, Tag, TagEnd};
 use serde_json::Value;
 
 use crate::{frontmatter, highlight::source_code_to_html};
