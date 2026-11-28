@@ -1,12 +1,12 @@
 # 起動とか
 
-`cargo-make` を入れる.
-- `cargo make generate-dev`: `./build` に dev 版を生成する
-- `cargo make generate`: `./build` に release 版を生成する
-- `cargo make serve`: localhost:8080 でサーブする
-- `cargo make watch`: 監視しつつ生成しなおす
-- `cargo make serve-watch`: 監視しつつ生成しなおしつつ serve も.
-- `cargo make generate-release`: `./MiSawa.github.io` に生成する
+`direnv allow` / `nix develop` で `menu` を見る。
+- `generate-dev`: `./build` に dev 版を生成する
+- `generate`: `./build` に release 版を生成する
+- `generate-watch`: 監視しつつ生成しなおす
+- `serve`: localhost:8080 でサーブする
+- `dev:start` / `dev:stop`: 監視しつつ生成しなおしつつ serve も.
+- `generate-release`: `./MiSawa.github.io` に生成する
 
 
 # front matter に書くこと
