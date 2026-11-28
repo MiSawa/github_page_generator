@@ -1,4 +1,4 @@
-use anyhow::{anyhow, Result};
+use anyhow::{Result, anyhow};
 use camino::Utf8Path as Path;
 
 pub fn compile(file: impl AsRef<Path>) -> Result<Vec<u8>> {
