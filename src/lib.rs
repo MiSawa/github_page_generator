@@ -113,7 +113,7 @@ impl<'a> SSBuilder<'a> {
         for page in &self.resources {
             output(&mut self.context, temp_dir_path, page)?;
         }
-        let dir = temp_dir.into_path();
+        let dir = temp_dir.keep();
         if let Err(e) = fs::remove_dir_all(output_dir.as_ref()) {
             if e.kind() != std::io::ErrorKind::NotFound {
                 bail!(e);

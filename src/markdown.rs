@@ -32,7 +32,7 @@ impl MarkdownDocument {
     }
 }
 
-fn parse_to_events(markdown: &str) -> Result<Vec<Event>> {
+fn parse_to_events(markdown: &str) -> Result<Vec<Event<'_>>> {
     let mut options = Options::empty();
     options.insert(Options::ENABLE_TABLES);
     options.insert(Options::ENABLE_FOOTNOTES);
