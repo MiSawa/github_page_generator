@@ -3,7 +3,7 @@ use std::{
     sync::{Arc, Mutex},
 };
 
-use anyhow::{anyhow, bail, Context as _, Result};
+use anyhow::{Context as _, Result, anyhow, bail};
 use camino::{Utf8Path as Path, Utf8PathBuf as PathBuf};
 use handlebars::Handlebars;
 use hashed::HashedResources;
